@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Farouk Soltani 👋
 
-<!--
-**SoltaniFarouk/SoltaniFarouk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Full-Stack Developer based in Germany 🇩🇪
 
-Here are some ideas to get you started:
+💻 Backend Developer specializing in:
+- PHP 8
+- Symfony
+- MySQL
+- REST APIs
+- Linux / Bash
+- Docker
+- Cloud & DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Mannheim, Germany
+
+## 🚀 Tech Stack
+
+Backend
+- PHP
+- Symfony
+- Node.js
+- Python
+
+Database
+- MySQL
+- PostgreSQL
+- SQL Server
+
+DevOps
+- Docker
+- Linux
+- Bash
+- Git
+- CI/CD
+
+Cloud
+- Microsoft Azure
+- Terraform
+
+## 📂 Featured Projects
+
+🔹 Call Center Automation (Asterisk + PHP)  
+🔹 SMS Gateway Platform  
+🔹 REST API Authentication System  
+🔹 Linux Automation Scripts  
+
+## 📫 Contact
+
+Email: farouk.soultani@gmail.com  
+LinkedIn: https://www.linkedin.com/in/farouk-soltani/
