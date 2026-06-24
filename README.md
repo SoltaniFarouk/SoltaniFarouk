@@ -60,6 +60,7 @@ My2Hand — Architected a multi-vendor marketplace (PHP/Symfony, API-first, DDD)
 
 ✅ Microsoft Azure Fundamentals (AZ-900)
 🎯 AZ-104 in progress
+🎯 AZ-204 in progress
 
 
 
