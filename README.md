@@ -1,58 +1,58 @@
-# Bonjour, je suis Farouk Soltani 👋
+# Hi, I'm Farouk Soltani 👋
 
-**Senior Full-Stack Engineer & Tech Lead** — 14+ ans d'expérience en production : PHP/Symfony, .NET, infrastructure cloud et DevOps.
+**Senior Full-Stack Engineer & Tech Lead** — 14+ years building and shipping production systems across PHP/Symfony, .NET, cloud infrastructure, and DevOps.
 
-Basé à Mannheim, Allemagne 🇩🇪 | Disponible pour des postes remote en EU
+Based in Mannheim, Germany 🇩🇪 | Open to remote roles in EU
 
 ---
 
-## 🧠 Ce que je fais
+## 🧠 What I Do
 
-- **Développement Backend** — PHP 8, Symfony 6/7, REST APIs, architecture événementielle
-- **Tech Leadership** — Code reviews, décisions d'architecture, mentoring, standards d'équipe
+- **Backend Development** — PHP 8, Symfony 6/7, REST APIs, event-driven architecture
+- **Tech Leadership** — Code reviews, architectural decisions, mentoring, team standards
 - **Infrastructure & DevOps** — Docker, Linux, Azure, CI/CD, PostgreSQL, Redis
-- **Administration Système** — Active Directory, LDAP, VoIP/Asterisk, automatisation réseau
-- **IoT & Embarqué** — ESP32, MQTT, systèmes télémétrie temps réel (C#/.NET)
+- **System Administration** — Active Directory, LDAP, VoIP/Asterisk, network automation
+- **IoT & Embedded** — ESP32, MQTT, real-time telemetry systems (C#/.NET)
 
 ---
 
-## 🚀 Stack Technique
+## 🚀 Tech Stack
 
-| Couche | Technologies |
+| Layer | Technologies |
 |---|---|
 | **Backend** | PHP 8, Symfony, Node.js, C#/.NET |
-| **Base de données** | PostgreSQL, MySQL, SQL Server |
+| **Database** | PostgreSQL, MySQL, SQL Server |
 | **DevOps** | Docker, Linux/Bash, Git, CI/CD, Terraform |
-| **Cloud** | Microsoft Azure (certifié AZ-900) |
+| **Cloud** | Microsoft Azure (AZ-900 certified) |
 | **Messaging** | Redis, RabbitMQ |
-| **Autre** | Asterisk/VoIP, ESP32/IoT, LDAP, Nextcloud |
+| **Other** | Asterisk/VoIP, ESP32/IoT, LDAP, Nextcloud |
 
 ---
 
-## 📂 Projets mis en avant
+## 📂 Featured Projects
 
 ### 🤖 [chatbot-v0](https://github.com/SoltaniFarouk/chatbot-v0)
-Backend chatbot modulaire en PHP 8 — architecture en couches (Controller → Service → Repository → Model), Dockerisé avec docker-compose, MySQL, REST API, tests PHPUnit.
-> *Conçu pour démontrer une architecture propre et la testabilité en PHP.*
+Modular chatbot backend in PHP 8 — layered architecture (Controller → Service → Repository → Model), Dockerized with docker-compose, MySQL, REST API, PHPUnit tests.
+> *Built to demonstrate clean architecture and testability in a PHP backend context.*
 
 ### ⚙️ [symfony7-playground](https://github.com/SoltaniFarouk/symfony_7_test)
-Exploration pratique des fonctionnalités de Symfony 7 — routing, services, Doctrine ORM, endpoints REST.
-> *Utilisé pour maintenir une maîtrise approfondie du framework.*
+Hands-on exploration of Symfony 7 features — routing, services, Doctrine ORM, REST endpoints.
+> *Used for staying sharp on framework internals and onboarding patterns.*
 
 ---
 
-## 💼 Expériences clés
+## 💼 Career Highlights
 
-- **Tech Lead @ ISE** (2017–2022) — Encadrement d'une équipe pluridisciplinaire sur des plateformes VoIP, systèmes IoT (ESP32/MQTT) et outils internes pour clients enterprise
-- **Freelance Cloud & DevOps** (2023–2026) — Infrastructure Docker, automatisation Azure, pipelines CI/CD pour PME
-- **My2Hand** — Architecture d'une marketplace multi-vendeurs (PHP/Symfony, API-first, DDD) pour le marché tunisien
+- **Tech Lead @ ISE** (2017–2022) — Led a cross-functional team building VoIP platforms, IoT systems (ESP32/MQTT), and internal tooling for enterprise clients
+- **Freelance Cloud & DevOps** (2023–2026) — Docker-based infrastructure, Azure automation, CI/CD pipelines for SME clients
+- **My2Hand** — Architected a multi-vendor marketplace (PHP/Symfony, API-first, DDD) for the Tunisian market
 
 ---
 
 ## 📜 Certifications
 
 - ✅ Microsoft Azure Fundamentals (AZ-900)
-- 🎯 AZ-104 en cours
+- 🎯 AZ-104 in progress
 
 ---
 
