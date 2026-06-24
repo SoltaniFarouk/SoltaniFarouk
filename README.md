@@ -35,10 +35,6 @@ Based in Mannheim, Germany 🇩🇪 | Open to remote roles in EU
 Modular chatbot backend in PHP 8 — layered architecture (Controller → Service → Repository → Model), Dockerized with docker-compose, MySQL, REST API, PHPUnit tests.
 > *Built to demonstrate clean architecture and testability in a PHP backend context.*
 
-### ⚙️ [symfony7-playground](https://github.com/SoltaniFarouk/symfony_7_test)
-Hands-on exploration of Symfony 7 features — routing, services, Doctrine ORM, REST endpoints.
-> *Used for staying sharp on framework internals and onboarding patterns.*
-
 ---
 
 ## 💼 Career Highlights
